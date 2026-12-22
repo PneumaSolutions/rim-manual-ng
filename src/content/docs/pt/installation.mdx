@@ -5,112 +5,117 @@ title: Instalação
 import Windows from "~/components/platform/Windows.astro"
 import MacOS from "~/components/platform/MacOS.astro"
 
-O modo como você adquire e instala o Remote Incident Manager depende do seu caso de uso e da sua configuração, mas, de qualquer forma, o processo é bastante simples.
+A forma de baixar e instalar o Remote Incident Manager depende do seu caso de uso e da sua configuração, mas, em qualquer caso, o processo é bastante simples.
 <Windows>
 ### Instalação típica para pessoas físicas
-Há apenas um pacote de instalação a ser usado, quer você esteja oferecendo ou recebendo assistência.
-1. [Faça o download do Remote Incident Manager] (https://getrim.app/win)
+Há apenas um pacote de instalação a ser usado, independentemente de você estar oferecendo ou recebendo assistência.
+1. [Baixe o Remote Incident Manager](https://getrim.app/win)
 1. Execute o arquivo baixado.
-1. Se o controle de conta de usuário estiver ativado, pressione Alt+Y para aprovar a instalação.
-1. Quando o arquivo for iniciado, a instalação começará automaticamente. Não é necessário se preocupar com os próximos botões. Sente-se, relaxe e deixe que ele faça o que tem de fazer. Em segundos, o programa estará instalado e será iniciado automaticamente.  
-    1. A tela de boas-vindas permitirá que você escolha como usará o RIM. Se você planeja apenas receber suporte, pressione o botão "Receive Help Now" (Receber ajuda agora). Se você planeja fornecer suporte, clique no botão "Provide Help Now" (Fornecer ajuda agora). Essa decisão não é definitiva, pois o modo sempre pode ser alterado no aplicativo.
+1. Se o Controle de Conta de Usuário estiver ativado, pressione Alt+Y para aprovar a instalação.
+1. Assim que o arquivo for executado, a instalação começará automaticamente. Não há botões “Avançar” com os quais se preocupar. Basta sentar, relaxar e deixar o programa fazer seu trabalho. Em poucos segundos, o programa estará instalado e será iniciado automaticamente.  
+    1. A tela de boas-vindas permitirá que você escolha como usará o RIM principalmente. Se você planeja apenas receber suporte, pressione o botão “Receber Ajuda Agora”. Se você planeja fornecer suporte, clique no botão “Fornecer Ajuda Agora”. Essa decisão não é definitiva, pois o modo pode ser alterado a qualquer momento dentro do aplicativo.
 
-Isso é tudo o que há para fazer! Um atalho na área de trabalho será criado automaticamente para ajudar nas próximas inicializações do RIM. Além disso, o RIM configura uma tecla de atalho global multiuso (Windows+Shift+Backspace) que, entre outras coisas, inicia automaticamente o programa de onde quer que você esteja.
-### Instalador de acesso não assistido ou solicitado
-Se a pessoa que estiver prestando assistência tiver fornecido um instalador personalizado, você será avisado disso quando o instalador for iniciado. Isso ocorre porque esse instalador configurará automaticamente o RIM para o que é conhecido como acesso autônomo ou solicitado. Isso permitirá que a pessoa que o estiver ajudando inicie uma sessão com seu computador sem que você precise digitar uma palavra-chave. Abordaremos esses tipos de sessões em detalhes mais adiante neste manual.
+É só isso! Um atalho na área de trabalho será criado automaticamente para facilitar as execuções futuras do RIM. Além disso, o RIM configura uma tecla de atalho global multifuncional (Windows+Shift+Backspace) que, entre outras coisas, inicia automaticamente o programa de qualquer lugar que você estiver.
+### Instalador para acesso autônomo ou com solicitação
+Se a pessoa que está prestando assistência tiver fornecido a você um instalador personalizado, você será avisado sobre isso quando o instalador for iniciado. Isso ocorre porque esse instalador configurará automaticamente o RIM para o que é conhecido como acesso autônomo ou com solicitação. É isso que permitirá que a pessoa que está ajudando você inicie uma sessão com seu computador sem que você precise digitar uma senha. Abordaremos esses tipos de sessões em detalhes mais adiante neste manual.
 
 ### Instalação sem privilégios administrativos
 
-O instalador do Remote Incident Manager sempre tentará obter privilégios de administrador. Em ambientes em que não for possível obter privilégios de administrador, a instalação do RIM será executada dentro do escopo da conta de usuário atual, e não no nível do sistema.
+O instalador do Remote Incident Manager sempre tentará obter privilégios de administrador. Em ambientes onde não é possível obter privilégios de administrador, a instalação do RIM será realizada dentro do escopo da conta de usuário atual, e não no nível do sistema.
 
-A execução sem administrador não resulta em nenhuma limitação no lado do controlador do RIM. No entanto, há limitações que você encontrará no computador de destino.
+A execução sem privilégios de administrador não resulta em nenhuma limitação no lado do controlador do RIM. No entanto, existem limitações que você encontrará na máquina de destino.
 
-* O RIM só é executado quando o usuário do Windows que o instalou está conectado. 
+* O RIM só é executado quando o usuário do Windows que o instalou estiver conectado. 
 * O RIM não é executado na tela de login do Windows. 
-* O RIM não tem acesso à área de trabalho segura; isso significa que não há acesso aos prompts do UAC ou à tela de login ao desbloquear a máquina. 
-* A entrada remota do teclado não funciona se o foco no alvo estiver em um aplicativo elevado ou mesmo em um aplicativo executado com o sinalizador Windows UI Access, como uma cópia instalada de um leitor de tela. 
+* O RIM não tem acesso à área de trabalho segura; isso significa que não há acesso às solicitações do UAC nem à tela de login ao desbloquear a máquina. 
+* A entrada remota do teclado não funciona se o foco na máquina de destino estiver em um aplicativo com privilégios elevados ou mesmo em um aplicativo executado com o sinalizador de acesso à interface do usuário do Windows, como uma cópia instalada de um leitor de tela. 
 * A opção de pressionar Ctrl+Alt+Delete não funciona. 
 
-Se o RIM detectar que você se conectou a um destino Windows cuja cópia do RIM está sendo executada com recursos restritos, uma caixa de diálogo aparecerá no início da sessão para informá-lo. Você pode optar por reinstalar o RIM como administrador imediatamente ou continuar a sessão normalmente. Caso opte por ignorar essa caixa de diálogo, você ainda poderá reinstalar o RIM com privilégios de administrador a partir do menu da sessão.
+Se o RIM detectar que você se conectou a um alvo do Windows cuja cópia do RIM está sendo executada com recursos restritos, uma caixa de diálogo aparecerá no início da sessão para informá-lo. Você pode optar por reinstalar o RIM como administrador imediatamente ou continuar a sessão normalmente. Se você optar por ignorar essa caixa de diálogo, ainda poderá reinstalar o RIM com privilégios de administrador a partir do menu da sessão.
 
-Observe que a preferência de ignorar essa caixa de diálogo se aplica apenas à sua conta do RIM e ao computador de destino específico em questão. Se você se conectar a um computador de destino diferente, ou se outra pessoa da sua organização se conectar posteriormente ao mesmo computador de destino, a caixa de diálogo reaparecerá.
-
-
+Observe que a preferência de ignorar essa caixa de diálogo se aplica apenas à sua conta do RIM e ao destino específico em questão. Se você se conectar a um destino diferente, ou se outra pessoa da sua organização se conectar posteriormente ao mesmo destino, a caixa de diálogo reaparecerá.
 
 ### Instalação silenciosa
 
-Você desejará fazer isso ao implantar o RIM em várias máquinas. Basta usar o parâmetro de linha de comando **/S** em seu script de implementação. Observe que ele diferencia maiúsculas de minúsculas, portanto, é necessário um S maiúsculo.
+Você vai querer fazer isso ao implantar o RIM em várias máquinas. Basta usar o parâmetro de linha de comando **/S** em seu script de implantação. Observe que ele diferencia maiúsculas de minúsculas, portanto, é necessário usar um S maiúsculo.
 
 ### Instalando um perfil de servidor
 
-Se você estiver recebendo suporte remoto de uma organização que tenha um servidor RIM privado, ela terá enviado a você um link para uma página de configuração nesse servidor. Ao clicar nesse link, você chegará a uma página que fornecerá instruções sobre como instalar esse perfil de servidor na sua cópia do RIM. Observe que o RIM deve estar instalado para que o perfil seja adicionado; portanto, a página fornecerá links para os instaladores se você ainda não tiver instalado o RIM.
+Se você estiver recebendo suporte remoto de uma organização que possui um servidor RIM privado, ela terá enviado a você um link para uma página de configuração nesse servidor. Ao clicar nesse link, você será direcionado a uma página que fornecerá instruções sobre como instalar esse perfil de servidor em sua cópia do RIM. Observe que o RIM deve estar instalado para que o perfil seja adicionado; portanto, a página fornecerá links para os instaladores caso você ainda não tenha instalado o RIM.
 
 ### Considerações adicionais para servidores Windows
 
-Para instalar o RIM em seu Windows Server, conecte-se ao servidor via RDP. Para obter a experiência de conexão mais estável, recomendamos usar o aplicativo Remote Desktop da Microsoft Store.
+Para instalar o RIM em seu servidor Windows, conecte-se ao servidor via RDP. Para obter a conexão mais estável possível, recomendamos usar o aplicativo “Área de Trabalho Remota” da Microsoft Store.
 
-#### Obtenção de som e execução do Narrador
+#### Ativando o som e executando o Narrador
 
-Nas distribuições do Windows Server anteriores a 2022, você precisará ativar manualmente o som antes de iniciar o Narrator. Faça o seguinte quando estiver conectado:
-1. Pressione a tecla Windows+r.
+Para versões do Windows Server anteriores a 2022, você precisará ativar manualmente o som antes de iniciar o Narrador. Siga estas etapas após se conectar:
+1. Pressione a tecla Windows + R.
 1. Digite cmd e pressione Enter. Aguarde cerca de dez segundos.
 1. Digite:  
 **net start audiosrv**  
 e pressione Enter.
 
-De qualquer forma, pressione CTRL+Windows+Enter para ativar o Narrador. Se tudo tiver funcionado corretamente, você deverá obter a fala.  
+Em qualquer caso, pressione CTRL+Windows+Enter para ativar o Narrador. Se tudo funcionou corretamente, você deverá ouvir a narração.  
 Agora você pode seguir o procedimento de instalação conforme descrito acima.
-Observe que, nas distribuições do Windows Server anteriores a 2022, se você precisar de som para conexões subsequentes via RIM, precisará instalar um dispositivo de saída de som virtual no servidor. A versão gratuita do [Virtual Audio Cable] (http://virtualaudiocable.org/download/software/VACSetup.exe) deve ser suficiente.
+Observe que, para distribuições do Windows Server anteriores a 2022, se você precisar de som para conexões subsequentes via RIM, será necessário instalar um dispositivo virtual de saída de som no seu servidor. A versão gratuita do [Virtual Audio Cable](https://vac.muzychenko.net/en/download.htm) deve ser suficiente.
 </Windows>
 <MacOS>
-### Instalação típica para pessoas físicas
 
-Há apenas um pacote de instalação a ser usado, quer você esteja oferecendo ou recebendo assistência.
-1. [Faça o download do Remote Incident Manager] (https://getrim.app/mac)
-1. Vá para a pasta de downloads por meio do Finder (Option+command+L). Localize o arquivo .pkg baixado e abra-o com Command+O.
-1. Será exibido um assistente de instalação. Siga as instruções na tela.  
-Você está pronto para executar o Remote Incident Manager pela primeira vez! Você pode executá-lo a partir da pasta de aplicativos, acessada por meio de Command+Shift+A quando localizado no Finder. Uma tela de boas-vindas será exibida na primeira inicialização, permitindo que você escolha se deseja fornecer ou receber ajuda remota. Essa tela aparecerá apenas uma vez.  
-Além disso, a RIM configura uma tecla de atalho global multiuso (Option+Shift+Backspace) que, entre outras coisas, inicia automaticamente o programa de onde quer que você esteja.
+### Instalação típica para usuários individuais
+
+Há apenas um pacote de instalação a ser usado, independentemente de você estar oferecendo ou recebendo assistência.
+1. [Baixe o Remote Incident Manager](https://getrim.app/mac)
+1. Acesse sua pasta de downloads pelo Finder (Option+Command+L). Localize o arquivo .pkg baixado e abra-o com Command+O.
+1. Um assistente de instalação será exibido. Siga as instruções na tela.  
+Você está pronto para executar o Remote Incident Manager pela primeira vez! Você pode executá-lo a partir da pasta de aplicativos, acessada com Command+Shift+A enquanto estiver no Finder. Ao iniciar o programa pela primeira vez, você verá uma tela de boas-vindas, que permite escolher se deseja oferecer ou receber ajuda remota. Essa tela aparecerá apenas uma vez.  
+Além disso, o RIM configura uma tecla de atalho global multifuncional (Option+Shift+Backspace) que, entre outras coisas, inicia automaticamente o programa de qualquer lugar em que você estiver.
 
 #### Solução de problemas de instalação
 
-Embora todos os esforços sejam feitos para garantir uma instalação tranquila, às vezes ocorrem problemas. O instalador tem um recurso para que possamos fornecer suporte facilmente para esses erros raros e ocasionais. Caso encontre um erro durante a instalação, pressione *Command+L* para ir para o visualizador de registros, use a barra de ferramentas e clique em "Save" (Salvar). Você será questionado sobre onde deseja salvar a saída do log; salve-a onde possa localizá-la facilmente. O arquivo de texto resultante pode ser enviado para o nosso endereço de suporte, onde poderá ser analisado para localizar uma possível solução.
+Embora sejam envidados todos os esforços para garantir uma instalação tranquila, às vezes ocorrem problemas. O instalador possui um recurso que nos permite oferecer suporte facilmente para esses erros raros e ocasionais. Caso você encontre um erro durante a instalação, pressione *Command+L* para acessar o visualizador de logs, interaja com a barra de ferramentas e clique em “Salvar”. Será solicitado que você indique onde deseja salvar o log; salve-o em um local onde possa localizá-lo facilmente. O arquivo de texto resultante poderá então ser enviado para nosso endereço de suporte, onde será analisado para identificar uma possível solução.
 
 ### Permissões
 
-Devido ao comportamento de precaução do macOS ao lidar com aplicativos dessa natureza pela primeira vez, você precisará conceder algumas permissões ao Remote Incident Manager na primeira inicialização. O número de permissões varia de acordo com o fato de o Mac fornecer ou receber ajuda remota.
+Devido ao comportamento cauteloso do macOS ao lidar com aplicativos dessa natureza pela primeira vez, você precisará conceder algumas permissões ao Remote Incident Manager na primeira inicialização. O número de permissões variará dependendo se o seu Mac estará fornecendo ou recebendo ajuda remota.
 
-#### Driver Karabiner HID (somente alvo)
+#### Driver Karabiner HID (somente para o computador de destino)
 
-Esse é o driver que processa a entrada de um computador de controle que é recebida pelo RIM. Essa é uma extensão do sistema, portanto, você deve aprová-la manualmente. O Rim exibirá uma caixa de diálogo do sistema que o levará à seção Privacidade e segurança das configurações do sistema. Em seguida, role a tela até localizar o botão Allow (Permitir). Ao clicar nesse botão, será solicitada a senha ou o Touch ID.
+Este é o driver que processa as entradas de um computador controlador recebidas pelo RIM. Trata-se de uma extensão do sistema; portanto, você deve aprová-la manualmente. O RIM exibirá uma caixa de diálogo do sistema que o levará à seção “Privacidade e Segurança” das configurações do sistema. Em seguida, role a tela até localizar o botão de alternância chamado “.karabiner-virtualhiddevice-manager”. Ao clicar nele, será solicitada sua senha ou Touch ID. Depois de habilitar esse driver, clique no botão “Concluído”.
 
 #### Notificações
 
-A próxima solicitação de permissão da RIM será para notificações. A RIM notificará você quando uma sessão começar e terminar. O procedimento para conceder essa permissão é um pouco diferente.
-1. Acesse a central de notificações. Se estiver usando o VoiceOver, a central de notificações será acessada pressionando **VO+N**.
-1. Localize a notificação do Remote Incident Manager e, em seguida, ative-a (*VO+Space*).
-1. Pressione **VO+Command+Space** e, em seguida, ative a opção Permitir no menu pop-up exibido.
+A próxima solicitação de permissão do RIM será para notificações. O RIM irá notificá-lo quando uma sessão começar e terminar. O procedimento para conceder essa permissão é um pouco diferente.
+1. Acesse a central de notificações. Se estiver usando o VoiceOver, a central de notificações é acessada pressionando **VO+N**.
+1. Localize a notificação do Remote Incident Manager e, em seguida, ative-a (*VO+Espaço*).
+1. Pressione **VO+Command+Espaço** e, em seguida, ative a opção “Permitir” no menu pop-up que aparecerá.
 
-#### Recebimento de entrada
+#### Recebimento de entradas
 
 O RIM precisa de permissão para receber todas as entradas direcionadas a ele por meio de uma conexão remota.  
-Clique em "Continue" (Continuar) na janela do RIM e, nesse momento, será exibida uma caixa de diálogo do sistema solicitando permissões de serviço de acessibilidade. Se o VoiceOver não a focalizar imediatamente, pressione **VO+F1** duas vezes rapidamente. Em seguida, pressione a seta para baixo até "System dialogues" (Diálogos do sistema), pressione a seta para a direita e, em seguida, para baixo até a solicitação de permissões de entrada. Pressionar Enter abrirá a caixa de alerta e, nesse momento, você deverá segui-la até Configurações do sistema e marcar a caixa Remote Incident Manager na lista de aplicativos.
+Clique em “Continuar” na janela do RIM; nesse momento, aparecerá uma caixa de diálogo do sistema solicitando permissões de Controle de Dispositivo e Acesso a Dados. Se o VoiceOver não selecionar imediatamente essa caixa, pressione **VO+F2** duas vezes rapidamente. Em seguida, use a seta para baixo para chegar à solicitação de permissões de entrada. Pressionar Enter nessa solicitação abrirá a caixa de alerta; a partir daí, siga as instruções até as “Configurações do Sistema” e marque a caixa do Remote Incident Manager na lista de aplicativos.
 
-#### Captura de saída de tela (somente alvo)
+#### Acesso à Área de Trabalho Remota
 
-A última solicitação de permissão do RIM será para capturar a saída da tela que será canalizada pela conexão remota. O procedimento para isso é semelhante ao procedimento anterior.
+O RIM precisa de permissão para utilizar os recursos de área de trabalho remota no macOS.  
+Clique em “Continuar” na janela do RIM; em seguida, aparecerá uma caixa de diálogo do sistema solicitando permissões de acesso à área de trabalho remota. Se o VoiceOver não selecionar imediatamente essa opção, pressione **VO+F2** duas vezes rapidamente. Em seguida, use a seta para baixo até a solicitação de permissão para área de trabalho remota. Ao pressionar Enter, uma caixa de alerta será exibida; nesse momento, siga as instruções até “Configurações do Sistema” e marque a caixa “Remote Incident Manager” na lista de aplicativos.
+
+#### Captura da saída da tela (somente no computador de destino)
+
+A solicitação final de permissão do RIM será para capturar a saída da tela, que será transmitida pela conexão remota. O procedimento para isso é semelhante ao procedimento anterior.
 
 #### Permissões de descoberta de rede local
 
-Essa permissão opcional aparecerá somente quando você iniciar uma sessão que envolva um Mac em sua rede local. Basta clicar no botão "Allow" (Permitir) na caixa de diálogo resultante e essa permissão será concedida permanentemente.
-
-### Instalação de um perfil de servidor
-
-Se você estiver recebendo suporte remoto de uma organização que tenha um servidor RIM privado, ela terá enviado a você um link para uma página de configuração nesse servidor. Ao clicar nesse link, você chegará a uma página que fornecerá instruções sobre como instalar esse perfil de servidor na sua cópia do RIM. Observe que o RIM deve estar instalado para que o perfil seja adicionado, portanto, a página fornecerá links para os instaladores se você ainda não tiver instalado o RIM.
+Essa permissão opcional só aparecerá quando você iniciar uma sessão envolvendo um Mac na sua rede local. Basta clicar no botão “Permitir” na caixa de diálogo exibida, e essa permissão será concedida permanentemente.
 
 ### Desinstalação do RIM
 
-Se você encontrar algum problema que interrompa a instalação do RIM, talvez queira executar uma reinstalação limpa do aplicativo. Devido à natureza complexa da distribuição do RIM para Mac OS, simplesmente mover o aplicativo para a lixeira não o desinstalará e, portanto, pode não resolver totalmente o problema.
+Caso você encontre algum problema grave com a instalação do RIM, talvez seja necessário realizar uma reinstalação completa do aplicativo. Devido à complexidade da distribuição do RIM para Mac OS, simplesmente mover o aplicativo para a lixeira não o desinstalará e, portanto, pode não resolver totalmente o seu problema.
 
-A RIM oferece um método fácil de desinstalação completa. Ao clicar no botão "Sobre" na janela principal, você verá um botão de desinstalação na tela Sobre exibida. Clicar nesse botão resultará em uma caixa de diálogo de confirmação, após a qual será solicitada a senha ou o Touch ID para prosseguir com a desinstalação. Você receberá uma mensagem de confirmação quando a desinstalação for concluída.
+O RIM oferece um método fácil para se desinstalar completamente. Ao clicar no botão “Sobre” na janela principal, você verá um botão de desinstalação na tela “Sobre” que será exibida. Ao clicar nesse botão, será exibida uma caixa de diálogo de confirmação; em seguida, será solicitada sua senha ou Touch ID para prosseguir com a desinstalação. Você receberá uma mensagem de confirmação assim que a desinstalação for concluída.
+
 </MacOS>
+
+### Instalando um perfil de servidor
+
+Se você estiver recebendo suporte remoto de uma organização que possui um servidor RIM privado, ela terá enviado a você um link para uma página de configuração nesse servidor. Ao clicar nesse link, você será direcionado a uma página que fornecerá instruções sobre como instalar esse perfil de servidor em sua cópia do RIM. Observe que o RIM deve estar instalado para que o perfil seja adicionado; portanto, a página fornecerá links para os instaladores caso você ainda não tenha instalado o RIM.

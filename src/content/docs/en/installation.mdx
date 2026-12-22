@@ -61,6 +61,7 @@ You can now follow the install procedure as described above.
 Please note that for Windows Server distributions prior to 2022, if you need sound for subsequent connections via RIM, you will need to install a virtual sound output device on your server. The free version of [Virtual Audio Cable](https://vac.muzychenko.net/en/download.htm) should suffice.
 </Windows>
 <MacOS>
+
 ### Typical Installation for Individuals
 
 There is only one installation package to use, whether you are offering or receiving assistance.
@@ -80,7 +81,7 @@ Due to macOS's precautionary behavior when dealing with applications of this nat
 
 #### Karabiner HID driver (Target only)
 
-This is the driver that processes input from a controlling computer that is received by RIM. This is a system extension, thus you must manually approve it. Rim will bring up a system dialogue that will take you to the Privacy and Security section of system settings. You will then want to scroll until you locate the Allow button. Clicking this will prompt you for your password or touch ID.
+This is the driver that processes input from a controlling computer that is received by RIM. This is a system extension, thus you must manually approve it. Rim will bring up a system dialogue that will take you to the Privacy and Security section of system settings. You will then want to scroll until you locate the toggle button labeled ".karabiner-virtualhiddevice-manager". Clicking this will prompt you for your password or touch ID. Once you've enabled this driver, activate the "Done" button.
 
 #### Notifications
 
@@ -92,7 +93,12 @@ The next permission request from RIM will be for notifications. RIM will notify 
 #### Receiving Input
 
 RIM needs permission to receive all the input directed to it over a remote connection.  
-Click "Continue" in the RIM window, at which point a system dialogue requesting accessibility service permissions will appear. If VoiceOver does not immediately focus it, press **VO+F1** twice quickly. Then, down arrow to "System dialogues," press right arrow, and then down to the input permissions request. Pressing enter on that will open the alert box, at which point you will want to follow it to System Settings and check the Remote Incident Manager box in the list of applications.
+Click "Continue" in the RIM window, at which point a system dialogue requesting Device Control and Data Access permissions will appear. If VoiceOver does not immediately focus it, press **VO+F2** twice quickly. Then, arrow down to the input permissions request. Pressing enter on that will open the alert box, at which point you will want to follow it to System Settings and check the Remote Incident Manager box in the list of applications.
+
+#### Remote Desktop Access
+
+RIM needs permission to leverage remote desktop capabilities within macOS.  
+Click "Continue" in the RIM window, at which point a system dialogue requesting remote desktop access permissions will appear. If VoiceOver does not immediately focus it, press **VO+F2** twice quickly. Then, arrow down to the remote desktop permission request. Pressing enter on that will open the alert box, at which point you will want to follow it to System Settings and check the Remote Incident Manager box in the list of applications.
 
 #### Capturing Screen Output (Target only)
 
@@ -102,13 +108,14 @@ The final permission request from RIM will be for capturing the screen output wh
 
 This optional permission will only appear when you initiate a session involving a Mac on your local area network. Simply click the "Allow" button in the resulting dialog that appears, and this permission will be permanently granted.
 
-### Installing a Server Profile
-
-If you are receiving remote support from an organization who has a private RIM server, they will have sent you a link to a configuration page on that server. Once you click this link, you will arrive on a page that will provide instructions on how to install this server profile into your copy of RIM. Note that RIM must be installed in order for the profile to be added, thus the page will provide links to the installers if you have not yet installed RIM.
-
 ### Uninstalling RIM
 
 Should you encounter any show-stopping problems with your installation of RIM, you may wish to perform a clean reinstall of the app. Due to the complex nature of the RIM distribution for Mac OS, simply moving the app to the trash will not uninstall it, and thus may not fully resolve your issue.
 
 RIM provides an easy method to fully uninstall itself. When you click the "About" button in the main window, you will see an uninstall button in the About screen that appears. Clicking this button will result in a confirmation dialogue, afterwhich you will be prompted for your password or touch ID in order to proceed with uninstallation. You will be given a confirmation message once the uninstallation is complete.
+
 </MacOS>
+
+### Installing a Server Profile
+
+If you are receiving remote support from an organization who has a private RIM server, they will have sent you a link to a configuration page on that server. Once you click this link, you will arrive on a page that will provide instructions on how to install this server profile into your copy of RIM. Note that RIM must be installed in order for the profile to be added, thus the page will provide links to the installers if you have not yet installed RIM.
